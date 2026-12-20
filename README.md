@@ -1,5 +1,8 @@
 # Self-Hosted n8n + PostgreSQL 16 + Caddy Auto-HTTPS Starter (Lite)
 
+[![Self-Host n8n Save 90% vs Zapier](https://costopslab.com/badges/n8n-vs-zapier.svg)](https://costopslab.com/calculators/automation-cost/)
+[![CostOpsLab Live LLM Prices](https://costopslab.com/badges/models-tracked.svg)](https://costopslab.com/)
+
 Minimal, production-oriented Docker Compose template to self-host [n8n](https://n8n.io/) on a $5–$6/month VPS with **PostgreSQL 16** (instead of SQLite) and **Caddy 2 automatic Let's Encrypt HTTPS**.
 
 > **Benchmark your migration savings first:** Use the free interactive **[Zapier vs Make vs Self-Hosted n8n Cost Calculator](https://costopslab.com/calculators/automation-cost/)** or compare **[470+ Live LLM API Prices](https://costopslab.com/)** on [CostOpsLab](https://costopslab.com/).
@@ -38,6 +41,7 @@ Per-task and per-credit automation platforms scale steeply on multi-step workflo
 
 ## Helpful Free Tools (Updated Daily)
 - **[Live LLM API Cost Calculator (470+ Models)](https://costopslab.com/)** — Includes prompt-caching discount sliders
+- **[Open-Source Daily LLM Pricing CSV/JSON Repo](https://github.com/leozhou8966-tech/llm-api-pricing-live)** — Auto-updated daily Markdown/CSV/JSON tracker across 470+ models
 - **[Cheapest LLM APIs Live Ranking](https://costopslab.com/guides/cheapest-llm-apis-live-ranking/)** — Auto-ranked daily
 - **[AI Voice Agent Cost Estimator](https://costopslab.com/calculators/ai-voice-agent-cost/)** — ElevenLabs + STT + LLM + Telephony
 - **[Verified Open-Source MCP Server Directory](https://costopslab.com/mcp-directory/)** — Top 50 npm MCP packages ranked daily
