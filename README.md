@@ -46,8 +46,9 @@ Per-task and per-credit automation platforms scale steeply on multi-step workflo
 - **[AI Voice Agent Cost Estimator](https://costopslab.com/calculators/ai-voice-agent-cost/)** — ElevenLabs + STT + LLM + Telephony
 - **[Verified Open-Source MCP Server Directory](https://costopslab.com/mcp-directory/)** — Top 50 npm MCP packages ranked daily
 
-## Need Production Backups + Ready-to-Import Operational Workflows?
-This free MIT starter gives you the clean Docker + PostgreSQL + Caddy baseline. If you want automated encrypted daily PostgreSQL backups (14-day retention), a Cloudflare Worker AI API daily spend-cap guard, and 3 importable operational n8n workflow JSONs (MoR webhook fulfillment, AI credit budget guard, and silent uptime sentinel), check out the **[CostOpsLab Production Starter Packs](https://costopslab.com/packs/)**.
+## Notes & Optional Extras
+- **When not to self-host:** If you run fewer than ~1,000 workflows/month and don't want to patch a Linux VPS, Make.com's free or $10/mo starter plan is simpler.
+- **Optional paid starter kits:** This free MIT repo gives you the clean Docker + PostgreSQL + Caddy baseline. If you prefer not to write your own daily encrypted Postgres backup cron (14-day retention), Cloudflare Worker API spend-cap guard, and operational n8n workflows from scratch, the full bundles are available at **[costopslab.com/packs](https://costopslab.com/packs/)**.
 
 ## License
 MIT
